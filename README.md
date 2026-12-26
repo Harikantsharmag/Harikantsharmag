@@ -1,22 +1,36 @@
 # Harikant Sharma
 
-Information Systems Engineering student at Humber Polytechnic in Toronto, graduating in 2027. I work on networking and security, and I'm preparing for the CCNA (200-301).
+Information Systems Engineering student at Humber Polytechnic in Toronto, graduating in 2027. I build network security, IoT and machine learning projects in Python, and I'm preparing for the CCNA (200-301).
 
 [LinkedIn](https://www.linkedin.com/in/harikant-sharma-a05b2a240/) · [Portfolio](https://harikant.net) · [harikantsharma.g@gmail.com](mailto:harikantsharma.g@gmail.com)
 
-## Projects
+## Engineering projects
 
-**[IOS Config Auditor](https://github.com/Harikantsharmag/ios-config-auditor)** · Python, Cisco IOS, GitHub Actions<br>
-Checks Cisco router and switch configs for security problems. It finds access list entries that can never take effect, and shows which line permits or blocks a given packet.
+### IOS Config Auditor
 
-**[FairRead](https://github.com/Harikantsharmag/FairRead-Hospital-Readmission-ML)** · Python, XGBoost, SHAP, Streamlit · with Aastha Mistry<br>
-Predicts 30-day hospital readmission for patients with diabetes, explains each prediction, and measures whether the model treats groups fairly. [See the project site](https://harikantsharmag.github.io/FairRead-Hospital-Readmission-ML/).
+[![Live preview](https://img.shields.io/badge/Live_preview-2ea44f?style=flat-square)](https://harikantsharmag.github.io/ios-config-auditor/) [![Code](https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github)](https://github.com/Harikantsharmag/ios-config-auditor)
 
-**Smart Home Automation** · ESP32, Zigbee, BLE, Firebase · with Aleks Moskalev and Kaushal Khadka<br>
-Connects room sensors to a base station over Zigbee and BLE, stores readings in Firebase, and shows them on a web dashboard.
+Checks Cisco router and switch configs for security problems. It finds access list entries that can never take effect, and shows which line permits or blocks a given packet.<br>
+**Technologies:** Python, Cisco IOS, ACLs, OSPF, VLANs, GitHub Actions
 
-**Tic-Tac-Toe on Raspberry Pi** · Python, Sense HAT, Flask, Google Sheets<br>
-Plays on the Sense HAT LED grid and joystick, and saves results to a cloud scoreboard with a web page.
+### FairRead: hospital readmission prediction
+
+[![Live preview](https://img.shields.io/badge/Live_preview-2ea44f?style=flat-square)](https://harikantsharmag.github.io/FairRead-Hospital-Readmission-ML/) [![Code](https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github)](https://github.com/Harikantsharmag/FairRead-Hospital-Readmission-ML)
+
+Predicts 30-day hospital readmission for patients with diabetes, explains each prediction, and measures whether the model treats groups fairly. Built with Aastha Mistry.<br>
+**Technologies:** Python, XGBoost, scikit-learn, SHAP, Fairlearn, Streamlit
+
+### Raspberry Pi Tic-Tac-Toe
+
+[![Live preview](https://img.shields.io/badge/Live_preview-2ea44f?style=flat-square)](https://harikantsharmag.github.io/raspberry-pi-tic-tac-toe/) [![Code](https://img.shields.io/badge/Code-24292f?style=flat-square&logo=github)](https://github.com/Harikantsharmag/raspberry-pi-tic-tac-toe)
+
+A Sense HAT game with a joystick, an LED matrix display and a cloud scoreboard. Built with Aastha Mistry.<br>
+**Technologies:** Python, Raspberry Pi, Flask, Google Sheets API, JavaScript
+
+### Team project: Smart Home Automation
+
+Connects room sensors to a base station over Zigbee and BLE, stores readings in Firebase, and shows them on a web dashboard. Built with Aleks Moskalev and Kaushal Khadka.<br>
+**Technologies:** ESP32, Arduino C++, Zigbee, BLE, Firebase
 
 ## Skills
 
