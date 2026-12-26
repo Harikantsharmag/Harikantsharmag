@@ -6,26 +6,24 @@ Information Systems Engineering student at Humber Polytechnic in Toronto, gradua
 
 ## Projects
 
-**[IOS Config Auditor](https://github.com/Harikantsharmag/ios-config-auditor)** · Python, Cisco IOS, GitHub Actions
+**[IOS Config Auditor](https://github.com/Harikantsharmag/ios-config-auditor)** · Python, Cisco IOS, GitHub Actions<br>
 Checks Cisco router and switch configs for security problems. It finds access list entries that can never take effect, and shows which line permits or blocks a given packet.
 
-**[FairRead](https://github.com/Harikantsharmag/FairRead-Hospital-Readmission-ML)** · Python, XGBoost, SHAP, Streamlit · with Aastha Mistry
+**[FairRead](https://github.com/Harikantsharmag/FairRead-Hospital-Readmission-ML)** · Python, XGBoost, SHAP, Streamlit · with Aastha Mistry<br>
 Predicts 30-day hospital readmission for patients with diabetes, explains each prediction, and measures whether the model treats groups fairly. [See the project site](https://harikantsharmag.github.io/FairRead-Hospital-Readmission-ML/).
 
-**[Smart Home Automation](https://github.com/alemoskalev/IOT-House)** · ESP32, Zigbee, BLE, Firebase · with Aleks Moskalev and Kaushal Khadka
+**[Smart Home Automation](https://github.com/alemoskalev/IOT-House)** · ESP32, Zigbee, BLE, Firebase · with Aleks Moskalev and Kaushal Khadka<br>
 Connects room sensors to a base station over Zigbee and BLE, stores readings in Firebase, and shows them on a web dashboard.
 
-**[Tic-Tac-Toe on Raspberry Pi](https://github.com/Harikantsharmag/comm-engineering-bus-analysis)** · Python, Sense HAT, Flask, Google Sheets
+**[Tic-Tac-Toe on Raspberry Pi](https://github.com/Harikantsharmag/comm-engineering-bus-analysis)** · Python, Sense HAT, Flask, Google Sheets<br>
 Plays on the Sense HAT LED grid and joystick, and saves results to a cloud scoreboard with a web page.
 
 ## Skills
 
-| | |
-|---|---|
-| **Networking** | TCP/IP, VLANs, OSPF, ACLs, Wireshark |
-| **Security** | NIST CSF, incident response, configuration auditing |
-| **Programming** | Python, C++, SQL, Bash |
-| **Systems and hardware** | Linux, Windows Server, ESP32, Arduino, Raspberry Pi |
+- **Networking:** TCP/IP, VLANs, OSPF, ACLs, Wireshark
+- **Security:** NIST CSF, incident response, configuration auditing
+- **Programming:** Python, C++, SQL, Bash
+- **Systems and hardware:** Linux, Windows Server, ESP32, Arduino, Raspberry Pi
 
 ## Certification
 
