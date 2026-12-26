@@ -12,10 +12,10 @@ Checks Cisco router and switch configs for security problems. It finds access li
 **[FairRead](https://github.com/Harikantsharmag/FairRead-Hospital-Readmission-ML)** · Python, XGBoost, SHAP, Streamlit · with Aastha Mistry<br>
 Predicts 30-day hospital readmission for patients with diabetes, explains each prediction, and measures whether the model treats groups fairly. [See the project site](https://harikantsharmag.github.io/FairRead-Hospital-Readmission-ML/).
 
-**[Smart Home Automation](https://github.com/alemoskalev/IOT-House)** · ESP32, Zigbee, BLE, Firebase · with Aleks Moskalev and Kaushal Khadka<br>
+**Smart Home Automation** · ESP32, Zigbee, BLE, Firebase · with Aleks Moskalev and Kaushal Khadka<br>
 Connects room sensors to a base station over Zigbee and BLE, stores readings in Firebase, and shows them on a web dashboard.
 
-**[Tic-Tac-Toe on Raspberry Pi](https://github.com/Harikantsharmag/comm-engineering-bus-analysis)** · Python, Sense HAT, Flask, Google Sheets<br>
+**Tic-Tac-Toe on Raspberry Pi** · Python, Sense HAT, Flask, Google Sheets<br>
 Plays on the Sense HAT LED grid and joystick, and saves results to a cloud scoreboard with a web page.
 
 ## Skills
