@@ -18,8 +18,6 @@ Each one is about something that looked fine but wasn't.
 
 **Team project, Smart Home Automation:** room sensors that report to a web dashboard over Zigbee and Bluetooth, built with Aleks Moskalev and Kaushal Khadka. ESP32, Arduino C++, Firebase.
 
-Each project page says who did what.
-
 ## Skills
 
 - **Networks:** TCP/IP, VLANs, OSPF, access lists, Wireshark. Preparing for the Cisco CCNA (200-301).
