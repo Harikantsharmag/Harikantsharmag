@@ -4,7 +4,7 @@ I study Information Systems Engineering at Humber Polytechnic in Toronto and gra
 
 **[Open my portfolio](https://harikantsharmag.github.io/)** · [LinkedIn](https://www.linkedin.com/in/harikant-sharma-a05b2a240/) · [harikantsharma.g@gmail.com](mailto:harikantsharma.g@gmail.com)
 
-[![The name Harikant Sharma above an ink drawing of six computers. A red pencil has circled the one that is not plugged in.](https://harikantsharmag.github.io/preview.png)](https://harikantsharmag.github.io/)
+[![Harikant Sharma’s name beside a white equipment rack. Each box in it is a project. A green cable on the floor has a tag that says “Not plugged in”.](https://harikantsharmag.github.io/preview.png?v=2)](https://harikantsharmag.github.io/)
 
 ## Projects
 
