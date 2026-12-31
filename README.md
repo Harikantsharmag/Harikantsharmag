@@ -2,9 +2,9 @@
 
 I study Information Systems Engineering at Humber Polytechnic in Toronto and graduate in April 2027. I'm looking for work in **IT support, service delivery and early-career software development**, and I like finding out why things don't work.
 
-**[Open my portfolio](https://harikantsharmag.github.io/)** · [LinkedIn](https://www.linkedin.com/in/harikant-sharma-a05b2a240/) · [harikantsharma.g@gmail.com](mailto:harikantsharma.g@gmail.com)
+**[Open my portfolio](https://harikant.net/)** · [LinkedIn](https://www.linkedin.com/in/harikant-sharma-a05b2a240/) · [harikantsharma.g@gmail.com](mailto:harikantsharma.g@gmail.com)
 
-[![Harikant Sharma’s name beside a white equipment rack. Each box in it is a project. A green cable on the floor has a tag that says “Not plugged in”.](https://harikantsharmag.github.io/preview.png?v=2)](https://harikantsharmag.github.io/)
+[![Harikant Sharma’s name beside a white equipment rack. Each box in it is a project. A green cable on the floor has a tag that says “Not plugged in”.](https://harikant.net/preview.png?v=2)](https://harikant.net/)
 
 ## Projects
 
